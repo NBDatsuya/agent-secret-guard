@@ -1,0 +1,10 @@
+This package contains material derived from cc-safety-net
+(https://github.com/kenryu42/cc-safety-net), licensed under the MIT License:
+
+  Copyright (c) kenryu42
+
+The secret-protection rule catalog in src/rules.ts (basename, home-directory,
+key-variant, extension and coding-CLI credential tables, and the .env template
+exemptions) follows the structure and contents of cc-safety-net's
+src/core/rules/secret.ts. The command scanner, gitignore matcher, policy model
+and host adapters are independent implementations.

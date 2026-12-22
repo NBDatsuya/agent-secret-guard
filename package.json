@@ -1,0 +1,26 @@
+{
+  "name": "agent-secret-guard",
+  "version": "0.1.0",
+  "description": "Pre-execution guard that keeps coding agents (Kilo, Hermes, Antigravity) away from secrets, sensitive config files and git-ignored files.",
+  "private": true,
+  "type": "module",
+  "license": "LicenseRef-MITNC-1.0",
+  "author": "NBDatsuya",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "agent-secret-guard": "./bin/agent-secret-guard.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "guard": "node bin/agent-secret-guard.mjs"
+  }
+}
